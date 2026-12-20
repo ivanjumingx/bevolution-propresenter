@@ -1,0 +1,87 @@
+{
+  "test_connection": {
+    "path": "/version",
+    "description": "Requests the general information about the currently active ProPresenter instance.",
+    "operationId": "versionGet"
+  },
+  "list_libraries": {
+    "path": "/v1/libraries",
+    "description": "Requests a list of all the configured libraries.",
+    "operationId": "libraryListGet"
+  },
+  "list_library_presentations": {
+    "path": "/v1/library/{library_id}",
+    "description": "Requests an array of all items in the specified library.",
+    "operationId": "libraryGet"
+  },
+  "get_presentation": {
+    "path": "/v1/presentation/{uuid}",
+    "description": "Requests the details of the specified presentation.",
+    "operationId": "presentationGet"
+  },
+  "list_playlists": {
+    "path": "/v1/playlists",
+    "description": "Requests a list of all configured playlists.",
+    "operationId": "playlistGetAll"
+  },
+  "get_playlist": {
+    "path": "/v1/playlist/{playlist_id}",
+    "description": "Requests a list of the items in the specified playlist.",
+    "operationId": "playlistGet"
+  },
+  "list_themes": {
+    "path": "/v1/themes",
+    "description": "Requests a list of all configured themes and theme slides.",
+    "operationId": "themeGetAll"
+  },
+  "list_timers": {
+    "path": "/v1/timers",
+    "description": "Requests the details for all configured timers.",
+    "operationId": "timerGetAll"
+  },
+  "get_timer_status": {
+    "path": "/v1/timers/current",
+    "description": "Requests the current time for all configured timers.",
+    "operationId": "timerGetCurrentTimes"
+  },
+  "list_messages": {
+    "path": "/v1/messages",
+    "description": "Requests a list of all configured messages.",
+    "operationId": "messageGetAll"
+  },
+  "list_stage_layouts": {
+    "path": "/v1/stage/layouts",
+    "description": "Requests a list of the configured stage layouts.",
+    "operationId": "stageLayoutsGet"
+  },
+  "get_stage_layout_map": {
+    "path": "/v1/stage/layout_map",
+    "description": "Requests the currently selected stage layout for each configured stage screen.",
+    "operationId": "stageLayoutMapGet"
+  },
+  "get_active_presentation": {
+    "path": "/v1/presentation/active",
+    "description": "Requests the details of the currently active presentation.",
+    "operationId": "presentationGetActive"
+  },
+  "get_slide_index": {
+    "path": "/v1/presentation/slide_index",
+    "description": "Requests the index of the current slide/cue within the currently active presentation.",
+    "operationId": "presentationGetSlideIndex"
+  },
+  "get_slide_status": {
+    "path": "/v1/status/slide",
+    "description": "Requests the current/next slide text and image UUIDs.",
+    "operationId": "slideStatusGet"
+  },
+  "get_screen_configuration": {
+    "path": "/v1/status/screens",
+    "description": "Requests the details of all configured screens.",
+    "operationId": "statusScreensGet"
+  },
+  "list_stage_screens": {
+    "path": "/v1/stage/screens",
+    "description": "Requests a list of the configured stage screens.",
+    "operationId": "stageScreensGet"
+  }
+}
